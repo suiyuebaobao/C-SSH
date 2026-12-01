@@ -1,16 +1,16 @@
-# C-SSH 0.9.9
+# C-SSH 0.9.10
 
-[简体中文](README.md) · [Website](https://c-ssh.com/en) · [Install](INSTALL_EN.md) · [Features](FEATURES_EN.md) · [Self-hosting](SELF_HOSTING_EN.md) · [Changelog](CHANGELOG_EN.md)
+[简体中文](README.md) · [Website](https://c-ssh.com/en) · [Install](INSTALL_EN.md) · [Features](FEATURES_EN.md) · [Self-hosting](SELF_HOSTING_EN.md) · [Changelog archive](CHANGELOG_EN.md)
 
-C-SSH brings host management, terminals, files, monitoring, and an AI assistant into one client. This release adds the Linux x86_64 AppImage, aligned with the Mac 0.9.9 interface and workflows.
+C-SSH brings host management, terminals, files, monitoring, and an AI assistant into one client. Version 0.9.10 is available for Windows, Mac, Linux, and Android.
 
 ## What's changed
 
-- Improves switching, progress display, and task controls when multiple AI conversations are running.
-- Improves cloud sign-in, page loading, and startup.
-- Fixes display issues in some tool and search results.
+- Batch uploads and multi-file downloads transfer two files at a time by default. Resume the same task after a disconnect or after reopening the client.
+- Improves host monitoring, switching and reconnecting persistent terminal sessions, and file operations on desktop and Android.
+- Run multiple AI conversations on the same host in parallel, with less local storage growth during long chats and queries across hosts.
 
-The Windows, Mac, and Android 0.9.9 files are unchanged. Existing users of those builds do not need another download. Download and installation remain manual, with no automatic or forced upgrade.
+Download and install the update manually. See the [0.9.10 release notes](https://github.com/suiyuebaobao/C-SSH/releases/tag/v0.9.10) for all changes.
 
 ## Main features
 
@@ -19,16 +19,18 @@ The Windows, Mac, and Android 0.9.9 files are unchanged. Existing users of those
 - Manage and sync cloud configuration manually, or use local features without signing in.
 - The desktop server browser uses Google Chrome. This feature is not currently available on mobile.
 
-See [Features](FEATURES_EN.md) for platform differences. The relevant Linux interface, AI conversation flows, and data retention after upgrading were tested; this does not cover every distribution or network environment.
+See [Features](FEATURES_EN.md) for platform differences.
 
 ## Downloads
 
 | Platform | File | Bytes | Download |
 |---|---|---:|---|
-| Windows x64 | C-SSH_0.9.9_portable-Windows-x64.zip | 46,581,351 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.9-r2/C-SSH_0.9.9_portable-Windows-x64.zip) |
-| Mac Apple Silicon | C-SSH_0.9.9_macOS-arm64.dmg | 48,915,525 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.9-r2/C-SSH_0.9.9_macOS-arm64.dmg) |
-| Linux x86_64 | C-SSH_0.9.9_amd64.AppImage | 122,038,776 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.9-r2/C-SSH_0.9.9_amd64.AppImage) |
-| Android arm64 | C-SSH_0.9.9_android-arm64.apk | 46,778,053 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.9-r2/C-SSH_0.9.9_android-arm64.apk) |
+| Windows x64 | C-SSH_0.9.10_portable-Windows-x64.zip | 47,382,004 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_portable-Windows-x64.zip) |
+| Mac Apple Silicon | C-SSH_0.9.10_macOS-arm64.dmg | 47,452,875 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_macOS-arm64.dmg) |
+| Linux x86_64 | C-SSH_0.9.10_amd64.AppImage | 124,611,064 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_amd64.AppImage) |
+| Android arm64 | C-SSH_0.9.10_android-arm64.apk | 47,270,957 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_android-arm64.apk) |
+
+To upgrade the Windows x64 portable version, close C-SSH, extract the full ZIP, and update the executable and `resources/` together. Keep the existing `data/` folder.
 
 See [Installation](INSTALL_EN.md) for setup and data preservation. Older Linux ARM64 and deb packages remain in [past releases](https://github.com/suiyuebaobao/C-SSH/releases); they are not new builds in this release. iOS remains paused.
 
@@ -36,7 +38,7 @@ See [Installation](INSTALL_EN.md) for setup and data preservation. Older Linux A
 
 | File | SHA256 |
 |---|---|
-| C-SSH_0.9.9_portable-Windows-x64.zip | `f8e7b58ae96a6fcb603bd16af9d30090d0ce9d8defdd7f369ff4e9f157c93c34` |
-| C-SSH_0.9.9_macOS-arm64.dmg | `6d6c5b49a1e3d052c41c63345ec874699b340073ba4035b4b148bedf7b6dc8ad` |
-| C-SSH_0.9.9_amd64.AppImage | `f045637980ced45a0b0d9ebd25c3a6a3dc41cff16e3b249e162875e33cf051cf` |
-| C-SSH_0.9.9_android-arm64.apk | `960bba3cd79935f7bf46410d8ddd402dc70650d521c378616b8677c688d6bd02` |
+| C-SSH_0.9.10_portable-Windows-x64.zip | `de5ab976dfbd79b17279de1b1068634f7021fee1f5ad2ac7b672736f0c3467b3` |
+| C-SSH_0.9.10_macOS-arm64.dmg | `5dcb34db0f3b045836e11a233ebdd5b8303ae1a2120515218fc122000973f89e` |
+| C-SSH_0.9.10_amd64.AppImage | `9c7d9748fb189886be9c6b82a9155e95f695cd85d4beb5555ce08e121fba5b35` |
+| C-SSH_0.9.10_android-arm64.apk | `e0fc286ef4f9bb2ed672606a10aafa7c56ba7cd1a7bbdaecc9804b660fcb8c97` |
