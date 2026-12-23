@@ -1,5 +1,143 @@
 [简体中文](CHANGELOG.md) | **English**
 
+## 0.9.11 — 2026-12-23
+
+**A new workspace, smoother terminals and a more capable AI assistant.**
+
+C-SSH 0.9.11 refreshes the desktop and Android apps. It improves terminal connections, AI conversations, cloud sync and server management, and fixes several recurring issues.
+
+### 1. One desktop workspace
+
+Windows, macOS and Linux now share the same layout and controls.
+
+- A simpler black-and-white theme brings updated typography, icons, spacing and colors.
+- Host cards show CPU, memory and disk use in three rings.
+- Choose from five card sizes. C-SSH remembers your choice.
+- See network throughput, latency, uptime and the Agent version at a glance.
+- Switch between cards and a monitoring table.
+- Find hosts, work tabs and settings in a redesigned layout.
+- Resize the window and drag the side panel more comfortably, even in narrow windows.
+- Improved contrast and consistency in light and dark modes.
+
+### 2. AI assistant
+
+- Better cache reuse across turns reduces repeated input.
+- Long conversations are more efficient, and history and long-term memory take up less storage.
+- Improved memory retrieval helps preserve context when returning to a previous topic.
+- Large tool results can be read in sections, reducing unnecessary transfers.
+- Smoother streaming, Markdown rendering and scrolling through long messages.
+- Clearer totals for usage, recent cache hits and context usage.
+- Easier control over the model, reasoning effort and execution permissions.
+- The assistant follows the host you select.
+- Fixed conversations that could get stuck preparing a task.
+- Fixed unresponsive stop controls, duplicate requests and occasional failures to save conversations.
+
+New model configurations currently use the OpenAI-compatible interface.
+
+### 3. Terminal connections
+
+- Reuse available SSH connections to cut repeated authentication and wait time.
+- Opening a terminal connects to the selected host automatically.
+- Switch more smoothly between regular and persistent terminals.
+- Fixed a blank screen that could appear when opening a persistent terminal for the first time.
+- Fixed cases where processes lingered after disconnecting.
+- Closing a host tab disconnects its local terminal.
+- Customize the terminal text and background colors.
+- Smoother rendering during heavy output.
+- Improved resizing, window restoration and reconnection.
+
+### 4. Cloud sync
+
+- Sync dedicated SSH keys in encrypted form.
+- A new device tries the synced dedicated key first after downloading a host.
+- An authorized key can continue to work after the server login password changes.
+- Existing hosts can add their dedicated keys to sync.
+- Review the host name, address and sync status in the cloud.
+- Fixed cases where a revoked device could not sign in again.
+- More consistent host information and connection status across devices.
+
+### 5. Independent Agent versions
+
+The app and server components now have separate version numbers.
+
+| Component | Version |
+|---|---|
+| C-SSH app | 0.9.11 |
+| Linux Agent | 0.1.1 |
+| Windows Agent | 0.1.1 |
+| Windows DVC Bridge | 0.1.1 |
+| Windows Server Setup | 0.1.1 |
+
+- Updating the app alone no longer reinstalls Agents.
+- Linux and Windows Agents share one version number.
+- Compatible installed Agents can update automatically.
+- Windows DVC Bridge still needs Setup for the first installation. After that it can update with the Agent.
+- Windows component updates wait for active terminals and file transfers to finish.
+- Improved recovery after a failed upgrade.
+
+### 6. Files and performance
+
+- Faster loading and scrolling in large directories.
+- Better responsiveness during file transfers.
+- Less flicker, layout movement and repeated loading when switching pages.
+- More efficient background tasks.
+- Improved local storage, history compression and space reclamation.
+- Removed duplicate resources to reduce package size.
+- Improved stability during long sessions.
+
+### 7. Android redesign
+
+- Redesigned Hosts, Terminal, AI Assistant, Files, Monitoring, System Management, More and Settings.
+- Compact host cards with resource rings make better use of a phone screen.
+- Search and group hosts or filter them by monitoring status.
+- Consistent host pickers and bottom sheets.
+- Background monitoring helps avoid stale readings and incorrect offline states when switching apps.
+- Improved automatic terminal connections and background session handling.
+- Terminal shortcuts are hidden by default. Open them from the More menu.
+- Updated the default terminal font size and on-screen keyboard layout.
+- Fixed hosts incorrectly marked as undeployed after a cloud download.
+- Improved startup reliability and recovery messages.
+- Refined both themes and localized layouts.
+
+### 8. Other fixes
+
+- Fixed macOS Keychain access issues in some configurations.
+- Fixed inaccurate monitoring status on some hosts.
+- Fixed overlapping controls, clipped text, dropdowns and dialogs.
+- Improved scaling across display sizes and resolutions.
+- Refined layouts across nine languages.
+- Other stability fixes.
+
+---
+
+### Supported platforms
+
+| Platform | Package |
+|---|---|
+| Windows | x64 portable ZIP |
+| macOS | Apple Silicon, macOS 13 or later, ad-hoc signed DMG without Apple notarization |
+| Linux | x86_64 AppImage |
+| Android | ARM64 APK |
+
+### Before upgrading
+
+1. Back up local data first. This update upgrades the local data format. Older clients cannot open the upgraded data directly.
+2. On Windows, quit C-SSH, extract the full ZIP and replace the executable and resources together. Keep your existing data folder.
+3. On Android, install over the existing app without uninstalling it first.
+4. Older Agents update once on the first eligible connection. Later upgrades depend on the Agent version.
+5. If you manage servers from several devices, update all your clients.
+6. Android power-saving policies can affect background monitoring.
+
+---
+
+**C-SSH makes server management simpler.**
+
+[Website](https://c-ssh.com) · [Download](https://c-ssh.com/downloads) · [GitHub](https://github.com/suiyuebaobao/C-SSH)
+
+## 0.9.10 — 2026-12-01
+
+[Read the 0.9.10 release notes](https://github.com/suiyuebaobao/C-SSH/releases/tag/v0.9.10)
+
 ## 0.9.9 — Linux release (r2), 2026-11-13
 
 - Adds the Linux x86_64 AppImage, aligned with the Mac 0.9.9 interface and workflows.

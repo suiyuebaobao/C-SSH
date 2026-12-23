@@ -1,16 +1,18 @@
-# C-SSH 0.9.10
+# C-SSH 0.9.11
 
 [English](README_EN.md) · [官网](https://c-ssh.com) · [安装说明](INSTALL.md) · [功能介绍](FEATURES.md) · [自建云](SELF_HOSTING.md) · [历史更新日志](CHANGELOG.md)
 
-C-SSH 将主机管理、终端、文件、监控和 AI 助手放在同一个客户端中。0.9.10 提供 Windows、Mac、Linux 和 Android 四端下载。
+C-SSH 把终端、文件、监控和 AI 助手放在同一工作空间，支持 Windows、macOS、Linux 和 Android。
 
-## 这次更新
+## 0.9.11 更新亮点
 
-- 批量上传和多选下载默认同时传输两个文件，连接中断或重开客户端后可继续原任务。
-- 改善主机监控、持久终端的会话切换与重连，以及桌面和 Android 的文件操作。
-- 同一台主机可并行运行多个 AI 会话，并减少长会话和全局查询的本机存储占用。
+- **桌面工作空间** 三端共用一套布局，主机卡片支持五档大小，也可以切换到监控表格。
+- **终端与 AI** 打开终端自动连接已选主机。AI 助手随主机切换，支持多轮对话缓存和大型结果分段读取。
+- **跨设备连接** 专用 SSH 密钥可以加密同步。新设备优先使用已同步且仍获授权的密钥。
+- **服务器维护** Linux 和 Windows Agent 统一为 0.1.1。客户端单独升级时，同版 Agent 无需重装。
+- **Android** 新增后台监控，重新设计八个主要页面。终端快捷键默认收起，按需打开。
 
-请手动下载安装。完整变更见 [0.9.10 发布说明](https://github.com/suiyuebaobao/C-SSH/releases/tag/v0.9.10)。
+[阅读完整公告与升级提醒](https://github.com/suiyuebaobao/C-SSH/releases/tag/v0.9.11)
 
 ## 主要功能
 
@@ -21,24 +23,29 @@ C-SSH 将主机管理、终端、文件、监控和 AI 助手放在同一个客�
 
 功能与平台差异见[功能介绍](FEATURES.md)。
 
-## Downloads
+## 下载
 
-| Platform | File | Bytes | Download |
+| 平台 | 文件 | 字节 | 下载 |
 |---|---|---:|---|
-| Windows x64 | C-SSH_0.9.10_portable-Windows-x64.zip | 47,382,004 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_portable-Windows-x64.zip) |
-| Mac Apple Silicon | C-SSH_0.9.10_macOS-arm64.dmg | 47,452,875 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_macOS-arm64.dmg) |
-| Linux x86_64 | C-SSH_0.9.10_amd64.AppImage | 124,611,064 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_amd64.AppImage) |
-| Android arm64 | C-SSH_0.9.10_android-arm64.apk | 47,270,957 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_android-arm64.apk) |
+| Windows x64 | C-SSH_0.9.11_portable-Windows-x64.zip | 45,584,803 | [下载](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_portable-Windows-x64.zip) |
+| macOS Apple Silicon | C-SSH_0.9.11_macOS-arm64.dmg | 46,603,741 | [下载](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_macOS-arm64.dmg) |
+| Linux x86_64 | C-SSH_0.9.11_amd64.AppImage | 122,448,376 | [下载](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_amd64.AppImage) |
+| Android ARM64 | C-SSH_0.9.11_android-arm64.apk | 44,817,569 | [下载](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_android-arm64.apk) |
 
-Windows x64 便携版升级时，请先退出客户端，完整解压 ZIP，一起更新主程序和 `resources/`，保留原 `data/` 文件夹。
+**本次提供手动下载。升级前请先备份本地数据。** 首次启动会升级旧数据，旧版客户端无法直接读取升级后的数据。
 
-安装步骤与数据保留要求见[安装说明](INSTALL.md)。Linux ARM64 与 deb 等旧包保留在[历史发布](https://github.com/suiyuebaobao/C-SSH/releases)，不属于本次新包；iOS 暂停。
+- Windows 请退出程序，完整解压便携包，成套替换主程序和 `resources/`，保留原有 `data/`。
+- Mac 需 Apple Silicon 和 macOS 13 及以上版本。DMG 内的应用采用 ad-hoc 签名，未经 Apple 公证。
+- Android 可直接覆盖安装，后台监控受手机省电策略影响。
+- 旧版 Agent 在首次符合条件的连接时更新。Windows DVC Bridge 初次安装需运行 Setup。
 
-## SHA256
+安装步骤与数据保留要求见[安装说明](INSTALL.md)。Linux ARM64 与 deb 等旧包保留在[历史发布](https://github.com/suiyuebaobao/C-SSH/releases)，不属于本次新包。iOS 暂停。
 
-| File | SHA256 |
+## SHA-256
+
+| 文件 | SHA-256 |
 |---|---|
-| C-SSH_0.9.10_portable-Windows-x64.zip | `de5ab976dfbd79b17279de1b1068634f7021fee1f5ad2ac7b672736f0c3467b3` |
-| C-SSH_0.9.10_macOS-arm64.dmg | `5dcb34db0f3b045836e11a233ebdd5b8303ae1a2120515218fc122000973f89e` |
-| C-SSH_0.9.10_amd64.AppImage | `9c7d9748fb189886be9c6b82a9155e95f695cd85d4beb5555ce08e121fba5b35` |
-| C-SSH_0.9.10_android-arm64.apk | `e0fc286ef4f9bb2ed672606a10aafa7c56ba7cd1a7bbdaecc9804b660fcb8c97` |
+| C-SSH_0.9.11_portable-Windows-x64.zip | `3c1fc727a6cf00448a9bd6f2d083f33b3ad7a922a1c034cb275bf1a7daec23d0` |
+| C-SSH_0.9.11_macOS-arm64.dmg | `6e56905d38c47b29262697d3303ac21932ecd3ae515d1353ab0bde5e47058430` |
+| C-SSH_0.9.11_amd64.AppImage | `9e5ffeb76e14d550ba136e1d40749f84282eef854c003400094d42bff55a16da` |
+| C-SSH_0.9.11_android-arm64.apk | `fec02069bff424dcb0d3458dde1ac1ef37ae8d076a83826c9be5801f1d516cd3` |

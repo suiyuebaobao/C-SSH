@@ -1,16 +1,18 @@
-# C-SSH 0.9.10
+# C-SSH 0.9.11
 
 [简体中文](README.md) · [Website](https://c-ssh.com/en) · [Install](INSTALL_EN.md) · [Features](FEATURES_EN.md) · [Self-hosting](SELF_HOSTING_EN.md) · [Changelog archive](CHANGELOG_EN.md)
 
-C-SSH brings host management, terminals, files, monitoring, and an AI assistant into one client. Version 0.9.10 is available for Windows, Mac, Linux, and Android.
+C-SSH brings terminals, files, monitoring and AI into one workspace on Windows, macOS, Linux and Android.
 
-## What's changed
+## What's new in 0.9.11
 
-- Batch uploads and multi-file downloads transfer two files at a time by default. Resume the same task after a disconnect or after reopening the client.
-- Improves host monitoring, switching and reconnecting persistent terminal sessions, and file operations on desktop and Android.
-- Run multiple AI conversations on the same host in parallel, with less local storage growth during long chats and queries across hosts.
+- **Desktop workspace** All three desktop platforms share a layout. Choose from five host card sizes or use the monitoring table.
+- **Terminals and AI** Open a terminal to connect to the selected host. The assistant follows host selection, reuses cached context and reads large results in sections.
+- **Cross-device connections** Sync dedicated SSH keys in encrypted form. A new device tries the synced key first when it is still authorized.
+- **Server maintenance** Linux and Windows Agents now share version 0.1.1. An app-only upgrade no longer reinstalls a matching Agent.
+- **Android** Eight redesigned pages, background monitoring and an on-demand terminal shortcut bar.
 
-Download and install the update manually. See the [0.9.10 release notes](https://github.com/suiyuebaobao/C-SSH/releases/tag/v0.9.10) for all changes.
+[Read the release and upgrade notes](https://github.com/suiyuebaobao/C-SSH/releases/tag/v0.9.11)
 
 ## Main features
 
@@ -25,20 +27,25 @@ See [Features](FEATURES_EN.md) for platform differences.
 
 | Platform | File | Bytes | Download |
 |---|---|---:|---|
-| Windows x64 | C-SSH_0.9.10_portable-Windows-x64.zip | 47,382,004 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_portable-Windows-x64.zip) |
-| Mac Apple Silicon | C-SSH_0.9.10_macOS-arm64.dmg | 47,452,875 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_macOS-arm64.dmg) |
-| Linux x86_64 | C-SSH_0.9.10_amd64.AppImage | 124,611,064 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_amd64.AppImage) |
-| Android arm64 | C-SSH_0.9.10_android-arm64.apk | 47,270,957 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.10/C-SSH_0.9.10_android-arm64.apk) |
+| Windows x64 | C-SSH_0.9.11_portable-Windows-x64.zip | 45,584,803 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_portable-Windows-x64.zip) |
+| macOS Apple Silicon | C-SSH_0.9.11_macOS-arm64.dmg | 46,603,741 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_macOS-arm64.dmg) |
+| Linux x86_64 | C-SSH_0.9.11_amd64.AppImage | 122,448,376 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_amd64.AppImage) |
+| Android ARM64 | C-SSH_0.9.11_android-arm64.apk | 44,817,569 | [Download](https://github.com/suiyuebaobao/C-SSH/releases/download/v0.9.11/C-SSH_0.9.11_android-arm64.apk) |
 
-To upgrade the Windows x64 portable version, close C-SSH, extract the full ZIP, and update the executable and `resources/` together. Keep the existing `data/` folder.
+**Download manually and back up local data first.** On first launch, the app upgrades existing data. Older clients cannot read the upgraded data directly.
 
-See [Installation](INSTALL_EN.md) for setup and data preservation. Older Linux ARM64 and deb packages remain in [past releases](https://github.com/suiyuebaobao/C-SSH/releases); they are not new builds in this release. iOS remains paused.
+- On Windows, quit the app, extract the full ZIP, replace the executable and `resources/` together, and keep `data/`.
+- Mac requires Apple Silicon and macOS 13 or later. The app in the DMG is ad-hoc signed and has not been notarized by Apple.
+- Install the Android APK over the existing app. Power-saving settings may affect background monitoring.
+- Older Agents update on the first eligible connection. Windows DVC Bridge requires Setup for its first installation.
 
-## SHA256
+See [Installation](INSTALL_EN.md) for setup and data preservation. Older Linux ARM64 and deb packages remain in [past releases](https://github.com/suiyuebaobao/C-SSH/releases). They are not new builds in this release. iOS remains paused.
 
-| File | SHA256 |
+## SHA-256
+
+| File | SHA-256 |
 |---|---|
-| C-SSH_0.9.10_portable-Windows-x64.zip | `de5ab976dfbd79b17279de1b1068634f7021fee1f5ad2ac7b672736f0c3467b3` |
-| C-SSH_0.9.10_macOS-arm64.dmg | `5dcb34db0f3b045836e11a233ebdd5b8303ae1a2120515218fc122000973f89e` |
-| C-SSH_0.9.10_amd64.AppImage | `9c7d9748fb189886be9c6b82a9155e95f695cd85d4beb5555ce08e121fba5b35` |
-| C-SSH_0.9.10_android-arm64.apk | `e0fc286ef4f9bb2ed672606a10aafa7c56ba7cd1a7bbdaecc9804b660fcb8c97` |
+| C-SSH_0.9.11_portable-Windows-x64.zip | `3c1fc727a6cf00448a9bd6f2d083f33b3ad7a922a1c034cb275bf1a7daec23d0` |
+| C-SSH_0.9.11_macOS-arm64.dmg | `6e56905d38c47b29262697d3303ac21932ecd3ae515d1353ab0bde5e47058430` |
+| C-SSH_0.9.11_amd64.AppImage | `9e5ffeb76e14d550ba136e1d40749f84282eef854c003400094d42bff55a16da` |
+| C-SSH_0.9.11_android-arm64.apk | `fec02069bff424dcb0d3458dde1ac1ef37ae8d076a83826c9be5801f1d516cd3` |
