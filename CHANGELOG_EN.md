@@ -1,5 +1,32 @@
 [简体中文](CHANGELOG.md) | **English**
 
+## 0.9.12 — 2026-12-24
+
+C-SSH 0.9.12 makes host filtering, file navigation and account controls easier to use on Android. All four apps now link directly to the project on GitHub.
+
+### Android hosts and monitoring
+
+- Tap a status or group filter to choose from a bottom sheet that highlights the current selection.
+- CPU, memory and disk rings turn amber at 80% usage and red at 90%, making it easier to spot hosts running low on resources.
+- The top bar makes room for search and actions on smaller screens.
+
+### Files, accounts and settings on Android
+
+- The parent directory button, current path and refresh action now share a single toolbar.
+- The account page removes a repeated heading and aligns the sign-out button with its container. Cloud management, operation logs, monitoring, data protection and proxy settings now use consistent cards, type and spacing.
+- Updated backgrounds and separators improve readability in light and dark mode across host, file, terminal, AI, announcement and password dialogs.
+
+### GitHub access on all four platforms
+
+- On Windows, macOS and Linux, open GitHub from the top workspace bar. On Android, look to the left of the notification bell or at the bottom of More.
+
+### Downloads and upgrades
+
+- Download manually and back up local data first. Upgrading from 0.9.11 requires no extra migration. Linux and Windows Agents remain on 0.1.1.
+- On Windows x64, quit C-SSH, extract the full portable ZIP and replace the program and resources together. Keep your existing data folder.
+- The Mac DMG requires Apple Silicon and macOS 13 or later. The app is ad hoc signed and has not been notarized by Apple.
+- Linux is available as an x86_64 AppImage. On Android, install the ARM64 APK over your current installation to keep local data.
+
 ## 0.9.11 — 2026-12-23
 
 **A new workspace, smoother terminals and a more capable AI assistant.**
